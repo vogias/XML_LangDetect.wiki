@@ -14,4 +14,4 @@ Unrar it to a convenient place in your system.The unrared package should contain
 1. configure.properties file
 2. XML_LangDetector.jar
 3. XML_LangDetector_lib folder
-4. profiles folder
+4. Language profiles folder
