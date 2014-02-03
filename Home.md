@@ -16,5 +16,5 @@ Unrar it to a convenient place in your system.The unrared package should contain
 3. XML_LangDetector_lib folder,contains the various API used by XML_LangDetector.jar.
 4. Language profiles folder,contains all the language profiles used by the lang detection library.
 
-# First step:Configuration
+### First step:Configuration
 
