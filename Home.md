@@ -20,20 +20,20 @@ Unrar it to a convenient place in your system.The unrared package should contain
 In order the LangDetector to run smoothly there is some configuation that needs to be done.
 Open the configuration.properties and edit the following variables:
 
-`detect.schema.prefix=ods`
+`detect.schema.prefix=ods` -->Input a schema prefix name.
 
-`detect.schema.uri=http://ltsc.ieee.org/xsd/LOM`
+`detect.schema.uri=http://ltsc.ieee.org/xsd/LOM` -->Input the schema URI.
 
-`detect.elements=//ods:general/ods:title/ods:string,//ods:general/ods:description/ods:string`
+`detect.elements=//ods:general/ods:title/ods:string,//ods:general/ods:description/ods:string` --> Input the XPath expressions that represent the element you want to lange detect. For more than one elements use comma character to separate them.
 
-`detect.attribute.name=language`
+`detect.attribute.name=language`-->Input the language attribute name based on the schema used.
 
-`detect.lang.profiles=path_to_profiles_folder`
+`detect.lang.profiles=path_to_profiles_folder`-->Input the path to the language profiles folder(it is already contained in the same folder with the executeble)
 
-`detect.threadPool.size=2`
+`detect.threadPool.size=2`-->Input the thread pool size used for concurrent lang detection.Use with caution!
 
-`detection.report=true`
+`detection.report=true`-->Input true or false whether you need a brief report of the whole lang detection process.
 
-`log.file.path=path_to_logs`
+`log.file.path=path_to_logs`-->Input the path where the log file will be created.
 
-`log.file.name=langDetection`
+`log.file.name=langDetection`-->Input the filename of the log file.
