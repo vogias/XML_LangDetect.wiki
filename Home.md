@@ -7,9 +7,9 @@ XML_LangDetector is a java implemented XML element lang detector program.It uses
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 ***
 ## How it works
-First you should download it from [here]
+First you can download it from [here]
 (https://pithos.okeanos.grnet.gr/public/4LbKI3Az1CqwY5czjeXrJ3)
-Unrar it to a convenient place in your system.The unrared package should contain the following files:
+.Unrar it to a convenient place in your system.The unrared package should contain the following files:
 
 1. configure.properties file,it containts all the necessary configuration options.
 2. XML_LangDetector.jar,is the executable.
