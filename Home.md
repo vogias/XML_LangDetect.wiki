@@ -1,7 +1,7 @@
-Welcome to the XML_LangDetect wiki!
+Welcome to the XML_LangDetector wiki!
 ***
-## What XML_LangDetect is?
-XML_LangDetect is a java implemented XML element lang detector program.It uses a specific element's content and using [this](https://code.google.com/p/language-detection/) java library it injects the detected language as attribute to the specific element.
+## What XML_LangDetector is?
+XML_LangDetector is a java implemented XML element lang detector program.It uses a specific element's content and using [this](https://code.google.com/p/language-detection/) java library it injects the detected language as attribute to the specific element.
 ***
 ## Requirements
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
@@ -39,3 +39,8 @@ Open the configuration.properties and edit the following variables:
 `log.file.name=langDetection`-->**Input the filename of the log file.**
 
 ###Second Step:Run it!
+After you have made all the necessary configuration, it's time to run it:
+
+Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where XML_LangDetector.jar is located and enter the following:
+
+> java -jar XML_LangDetector.jar <INPUT FOLDER> <OUTPUT FOLDER> <BAD FOLDER>
