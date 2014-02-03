@@ -48,4 +48,20 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 As you can see the XML_LangDetector.jar needs to know the **input folder **where the XMLs that will be lang detected are placed, **the output folder** where the lang detected XMLs will be stored and finally the bad folder where the files that couldn't be detected will be stored.
 
 ***
+## Lang Detection Report
+If you choose a report to be created after the whole lang detection then it will look like the following:
+
+=========== Lang Detection Info ===========
+Number of files lang detected:6  
+Number of files not detected:0
+=========== Elements Lang Detected=========
+Element://ods:general/ods:title/ods:string, times lang detected:6
+Element://ods:general/ods:description/ods:string, times lang detected:6
+=========== General Info ==================
+Repository:COSMOS
+Date:Fri Jan 31 16:13:50 EET 2014
+Duration:681 msec
+Thread Pool Size:2
+CPU Cores:4
+===========================================
 
