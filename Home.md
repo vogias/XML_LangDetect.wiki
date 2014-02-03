@@ -52,16 +52,29 @@ As you can see the XML_LangDetector.jar needs to know the **input folder **where
 If you choose a report to be created after the whole lang detection then it will look like the following:
 
 =========== Lang Detection Info ===========
+
 Number of files lang detected:6  
+
 Number of files not detected:0
+
 =========== Elements Lang Detected=========
+
 Element://ods:general/ods:title/ods:string, times lang detected:6
+
 Element://ods:general/ods:description/ods:string, times lang detected:6
+
 =========== General Info ==================
+
 Repository:COSMOS
+
 Date:Fri Jan 31 16:13:50 EET 2014
+
 Duration:681 msec
+
 Thread Pool Size:2
+
 CPU Cores:4
+
 ===========================================
+
 
