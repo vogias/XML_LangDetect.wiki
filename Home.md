@@ -22,7 +22,7 @@ Open the configuration.properties and edit the following variables:
 
 `detect.schema.prefix=ods` -->_**Input a schema prefix name**_.
 
-`detect.schema.uri=http://ltsc.ieee.org/xsd/LOM` -->_Input the schema URI_.
+`detect.schema.uri=http://ltsc.ieee.org/xsd/LOM` -->**_Input the schema URI_.**
 
 `detect.elements=//ods:general/ods:title/ods:string,//ods:general/ods:description/ods:string` --> _**Input the XPath expressions that represent the element you want to lange detect. For more than one elements use comma character to separate them.**_
 
