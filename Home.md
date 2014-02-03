@@ -44,3 +44,8 @@ After you have made all the necessary configuration, it's time to run it:
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where XML_LangDetector.jar is located and enter the following:
 
 > java -jar XML_LangDetector.jar \<INPUT FOLDER\> \<OUTPUT FOLDER\> \<BAD FOLDER\>
+
+As you can see the XML_LangDetector.jar needs to know the **input folder **where the XMLs that will be lang detected are placed, **the output folder** where the lang detected XMLs will be stored and finally the bad folder where the files that couldn't be detected will be stored.
+
+***
+
