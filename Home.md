@@ -77,4 +77,7 @@ CPU Cores:4
 
 ===========================================
 
+***
+## Log file structure
 
+> TIMESTAMP REPOSITORY FILENAME LANGDETECTION_ELEMENT LANGDETECTED
