@@ -21,12 +21,19 @@ In order the LangDetector to run smoothly there is some configuation that needs 
 Open the configuration.properties and edit the following variables:
 
 `detect.schema.prefix=ods`
+
 `detect.schema.uri=http://ltsc.ieee.org/xsd/LOM`
+
 `detect.elements=//ods:general/ods:title/ods:string,//ods:general/ods:description/ods:string`
+
 `detect.attribute.name=language`
+
 `detect.lang.profiles=path_to_profiles_folder`
 
 `detect.threadPool.size=2`
+
 `detection.report=true`
+
 `log.file.path=path_to_logs`
+
 `log.file.name=langDetection`
