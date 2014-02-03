@@ -20,20 +20,20 @@ Unrar it to a convenient place in your system.The unrared package should contain
 In order the LangDetector to run smoothly there is some configuation that needs to be done.
 Open the configuration.properties and edit the following variables:
 
-`detect.schema.prefix=ods` -->Input a schema prefix name.
+`detect.schema.prefix=ods` -->_**Input a schema prefix name**_.
 
-`detect.schema.uri=http://ltsc.ieee.org/xsd/LOM` -->Input the schema URI.
+`detect.schema.uri=http://ltsc.ieee.org/xsd/LOM` -->_Input the schema URI_.
 
-`detect.elements=//ods:general/ods:title/ods:string,//ods:general/ods:description/ods:string` --> Input the XPath expressions that represent the element you want to lange detect. For more than one elements use comma character to separate them.
+`detect.elements=//ods:general/ods:title/ods:string,//ods:general/ods:description/ods:string` --> _**Input the XPath expressions that represent the element you want to lange detect. For more than one elements use comma character to separate them.**_
 
-`detect.attribute.name=language`-->Input the language attribute name based on the schema used.
+`detect.attribute.name=language`-->**_Input the language attribute name based on the schema used._**
 
-`detect.lang.profiles=path_to_profiles_folder`-->Input the path to the language profiles folder(it is already contained in the same folder with the executeble)
+`detect.lang.profiles=path_to_profiles_folder`-->_**Input the path to the language profiles folder(it is already contained in the same folder with the executeble)**_
 
-`detect.threadPool.size=2`-->Input the thread pool size used for concurrent lang detection.Use with caution!
+`detect.threadPool.size=2`-->_**Input the thread pool size used for concurrent lang detection.Use with caution!**_
 
-`detection.report=true`-->Input true or false whether you need a brief report of the whole lang detection process.
+`detection.report=true`-->_**Input true or false whether you need a brief report of the whole lang detection process.**_
 
-`log.file.path=path_to_logs`-->Input the path where the log file will be created.
+`log.file.path=path_to_logs`-->_**Input the path where the log file will be created.**_
 
-`log.file.name=langDetection`-->Input the filename of the log file.
+`log.file.name=langDetection`-->**Input the filename of the log file.**
