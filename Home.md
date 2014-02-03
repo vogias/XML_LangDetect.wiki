@@ -37,3 +37,5 @@ Open the configuration.properties and edit the following variables:
 `log.file.path=path_to_logs`-->_**Input the path where the log file will be created.**_
 
 `log.file.name=langDetection`-->**Input the filename of the log file.**
+
+###Second Step:Run it!
