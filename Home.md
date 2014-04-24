@@ -8,7 +8,7 @@ The latest jdk should be installed from [here](http://www.oracle.com/technetwork
 ***
 ## How it works
 First you can download it from [here]
-(https://pithos.okeanos.grnet.gr/public/4LbKI3Az1CqwY5czjeXrJ3)
+(https://pithos.okeanos.grnet.gr/public/QJFaFXxBKXFWSfOjsgKRc4)
 .Unrar it to a convenient place in your system.The unrared package should contain the following files:
 
 1. configure.properties file,it containts all the necessary configuration options.
